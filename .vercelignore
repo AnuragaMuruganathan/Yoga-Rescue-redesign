@@ -1,0 +1,9 @@
+# Keep `vercel deploy` uploads small: Vercel installs and builds remotely.
+node_modules
+.next
+.next-build
+out
+*.tsbuildinfo
+.env*
+.DS_Store
+design-system

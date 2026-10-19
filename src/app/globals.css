@@ -1,26 +1,110 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Bright brand teal: decoration and text on navy only (2.2:1 on white). */
+  --teal: #1cc1db;
+  /* Text on white/tint and backgrounds behind white text (5.5:1 with white). */
+  --teal-deep: #077384;
+  --teal-dark: #055a67;
+  --teal-tint: #e9f9fc;
+  --navy: #002f77;
+  --ink: #0b1f3a;
+  --muted: #4a5a70;
+  --line: #d9eef3;
+  --paper: #ffffff;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-teal: var(--teal);
+  --color-teal-deep: var(--teal-deep);
+  --color-teal-dark: var(--teal-dark);
+  --color-teal-tint: var(--teal-tint);
+  --color-navy: var(--navy);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-paper: var(--paper);
+  --font-sans: var(--font-ubuntu), ui-sans-serif, system-ui, sans-serif;
+  --ease-calm: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--teal);
+  color: #fff;
+}
+
+/* Two-tone ring: dark teal outline plus a white halo, visible on white, teal and navy. */
+:focus-visible {
+  outline: 2px solid var(--teal-deep);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px #fff;
+}
+
+a,
+button,
+summary,
+select {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  scroll-padding-top: 120px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Scroll reveal: visible unless JS is running and motion is allowed */
+@media (prefers-reduced-motion: no-preference) {
+  html.js .reveal {
+    opacity: 0;
+    transform: translate3d(0, 24px, 0);
+    transition:
+      opacity 0.8s var(--ease-calm),
+      transform 0.8s var(--ease-calm);
+  }
+  html.js .reveal.is-in {
+    opacity: 1;
+    transform: none;
+  }
+
+  /* Hero intro: pure CSS so the server-rendered text never flashes */
+  @keyframes hero-rise {
+    from {
+      transform: translate3d(0, 105%, 0);
+    }
+  }
+  @keyframes hero-fade {
+    from {
+      opacity: 0;
+      transform: translate3d(0, 16px, 0);
+    }
+  }
+  @keyframes hero-zoom {
+    from {
+      transform: scale(1.12);
+    }
+  }
+  .hero-zoom {
+    animation: hero-zoom 2s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+  .hero-rise {
+    animation: hero-rise 1.2s cubic-bezier(0.16, 1, 0.3, 1) both;
+    animation-delay: calc(0.15s + var(--i, 0) * 0.09s);
+  }
+  .hero-fade {
+    animation: hero-fade 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+    animation-delay: calc(0.5s + var(--i, 0) * 0.08s);
+  }
 }

@@ -1,0 +1,107 @@
+[
+  {
+    "slug": "hatha",
+    "name": "Hatha",
+    "desc": []
+  },
+  {
+    "slug": "vinyasa",
+    "name": "Vinyasa",
+    "desc": [
+      "Di kelas Vinyasa, kami menyelaraskan gerakan dengan napas untuk mengalir dari satu pose ke pose berikutnya. Istilah ini juga digunakan untuk menggambarkan rangkaian pose tertentu (Chaturanga ke upward-facing dog ke downward-facing dog) yang umum digunakan sepanjang kelas vinyasa."
+    ]
+  },
+  {
+    "slug": "ashtanga",
+    "name": "Ashtanga",
+    "desc": [
+      "Ashtanga adalah gaya yoga tradisional. Gaya ini menuntut fisik dan ditandai dengan rangkaian postur (asana) tertentu yang dilakukan dalam urutan yang telah ditetapkan, diselaraskan dengan olah napas. Ashtanga memadukan meditasi dan chanting, serta berlandaskan delapan tahapan yoga (eight limbs of yoga) sebagaimana dijelaskan oleh Patanjali dalam Yoga Sutra. Yoga Ashtanga dikenal mampu membangun kekuatan, kelenturan, dan kesehatan jantung, sekaligus meningkatkan kejernihan pikiran dan meredakan stres."
+    ]
+  },
+  {
+    "slug": "yin-yoga",
+    "name": "Yin Yoga",
+    "desc": [
+      "Serangkaian pose pasif di lantai yang ditahan lama, terutama melatih bagian bawah tubuh – pinggul, panggul, paha bagian dalam, dan tulang belakang bagian bawah. Area-area ini sangat kaya akan jaringan ikat.",
+      "Untuk jadwal lengkap, silakan lihat Jadwal & Harga di menu."
+    ]
+  },
+  {
+    "slug": "power-yoga",
+    "name": "Power Yoga",
+    "desc": [
+      "Istilah umum untuk pendekatan yoga bergaya vinyasa yang energik dan berbasis kebugaran."
+    ]
+  },
+  {
+    "slug": "aerial-yoga-and-anti-gravity",
+    "name": "Aerial Yoga",
+    "desc": [
+      "Bawa latihan yoga Anda ke level baru dengan Aerial Yoga di The Yoga Rescue!",
+      "Tingkatkan pengalaman yoga Anda dengan perpaduan unik antara kekuatan, kelenturan, dan keseruan. Cocok untuk semua tingkat, Aerial Yoga menggunakan hammock pendukung untuk membantu Anda menjelajahi peregangan yang lebih dalam, membangun kekuatan, dan meningkatkan keseimbangan.",
+      "Mengapa Mencoba Aerial Yoga?",
+      "Tingkatkan Kelenturan & Kekuatan: Hammock menopang tubuh Anda, memungkinkan peregangan yang lebih dalam dan pose yang lebih dinamis.",
+      "Perbaiki Postur & Alignment: Meredakan tekanan pada tulang belakang dan meningkatkan alignment tubuh secara keseluruhan.",
+      "Redakan Stres & Nikmati Keseruan: Rasakan tubuh yang lebih ringan, berenergi, dan segar dengan latihan yang menyenangkan dan membangkitkan semangat ini.",
+      "Semua tingkat diterima — tidak perlu pengalaman sebelumnya!"
+    ]
+  },
+  {
+    "slug": "inside-flow",
+    "name": "Inside Flow",
+    "desc": [
+      "Inside Flow adalah vinyasa flow yang revolusioner. Musik menggerakkan kelas yoga Inside Flow dan membingkai seluruh rangkaiannya. Selama kelas Inside Flow, Anda berpindah dengan lembut dari satu postur ke postur lain diiringi musik, yang membawa Anda ke dalam kondisi seperti trans, hampir meditatif. Gerakan dan napas menjadi Satu."
+    ]
+  },
+  {
+    "slug": "sound-healing",
+    "name": "Sound Healing",
+    "desc": [
+      "Kelas Sound Healing menggunakan getaran dan frekuensi untuk meningkatkan kesejahteraan fisik dan emosional. Melalui meditasi terpandu dan imersi suara, kelas-kelas ini dapat membantu mengurangi stres, menyeimbangkan energi, dan memperdalam relaksasi. Rasakan ketenangan yang mendalam saat berbagai frekuensi suara beresonansi dengan tubuh Anda."
+    ]
+  },
+  {
+    "slug": "class-style-wheel-yoga",
+    "name": "Wheel Yoga",
+    "desc": [
+      "Kelas Wheel Yoga pada umumnya menggunakan alat bantu roda untuk memungkinkan peregangan yang lebih dalam.",
+      "Kelas ini merupakan latihan yang lebih lambat dan penuh kesadaran, yang membantu melepaskan ketegangan, meningkatkan kelenturan, dan memperkuat kesadaran tubuh. Dengan menggunakan roda, Anda dapat bergerak dengan niat dan menghargai ritme Anda sendiri.",
+      "Kelas ini cocok untuk semua tingkat, bagi Anda yang ingin memperkaya latihan rutin atau ingin membuka tubuh dengan lembut melalui cara-cara baru."
+    ]
+  },
+  {
+    "slug": "pilates-mat-2",
+    "name": "Mat Pilates Fusion",
+    "desc": [
+      "Mat Pilates Fusion adalah kelas berbasis matras yang dinamis, memadukan prinsip Pilates klasik dengan latihan kekuatan fungsional untuk membentuk, menstabilkan, serta memperkuat otot inti dan glutes Anda.",
+      "Melalui gerakan yang penuh kesadaran dan intensitas yang terkontrol, sesi ini menargetkan otot-otot penstabil bagian dalam, memperbaiki postur, dan membangun kekuatan dari dalam ke luar.",
+      "Bersiaplah untuk kombinasi rangkaian Pilates, latihan beban, dan alur mobilitas yang dirancang untuk meningkatkan alignment, keseimbangan, serta koordinasi seluruh tubuh!"
+    ]
+  },
+  {
+    "slug": "prenatal-yoga",
+    "name": "Prenatal Yoga",
+    "desc": [
+      "Kelas untuk bergerak, rileks, bersantai, dan meringankan berbagai ketidaknyamanan fisik ringan yang muncul selama kehamilan. Kelas privat ini wajib dipesan terlebih dahulu! Hubungi kami melalui WhatsApp."
+    ]
+  },
+  {
+    "slug": "class-style-qigong",
+    "name": "Qigong",
+    "desc": []
+  },
+  {
+    "slug": "zumba",
+    "name": "Zumba",
+    "desc": []
+  },
+  {
+    "slug": "special-classes",
+    "name": "Kelas khusus",
+    "desc": [
+      "Kelas dengan tema yang berbeda atau yang mendalami elemen tertentu dari latihan yoga.",
+      "Harap diperhatikan bahwa beberapa kelas memerlukan reservasi atau pembelian tiket terlebih dahulu.",
+      "Untuk kelas dengan harga berbeda, kartu member Anda tetap dapat digunakan, tetapi dalam kebanyakan kasus memerlukan stempel + pembayaran selisih."
+    ]
+  }
+]
